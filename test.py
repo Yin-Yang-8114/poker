@@ -15,5 +15,14 @@
 
 
 
-
-print(replace_hand())
+def check_for(found):
+    if 4 in found.values():
+        return "Quartet"
+    elif 3 and 2 in found.values():
+        return "Full House"
+    elif 3 in found.values():
+        return "threesome"
+    elif 2 and 2 in found.values():
+        return "Two pairs"
+    elif 2 in found.values():
+        return "pair"
