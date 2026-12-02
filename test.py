@@ -15,14 +15,31 @@
 
 
 
-def check_for(found):
-    if 4 in found.values():
-        return "Quartet"
-    elif 3 and 2 in found.values():
-        return "Full House"
-    elif 3 in found.values():
-        return "threesome"
-    elif 2 and 2 in found.values():
-        return "Two pairs"
-    elif 2 in found.values():
-        return "pair"
+# def check_for(found):
+#     if 4 in found.values():
+#         return "Quartet"
+#     elif 3 and 2 in found.values():
+#         return "Full House"
+#     elif 3 in found.values():
+#         return "threesome"
+#     elif 2 and 2 in found.values():
+#         return "Two pairs"
+#     elif 2 in found.values():
+#         return "pair"
+
+hand=[("H","1"),("S","2"),("H","4"),("H","4"),("H","2")]
+
+
+
+def check_index_to_replace(hand):
+    replace = []
+    values= [i[1] for i in hand]
+    for index,num in enumerate(values):
+        if values.count(num)==1:
+            replace.append(index)
+    return replace
+
+print(check_index_to_replace(hand))
+
+
+# print(hiilw(liat1))

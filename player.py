@@ -4,7 +4,6 @@ from win_check import win_check
 
 def player(cards):
     hand = deel_card(cards,5)
-    print(hand)
     replace = validate_replace_hand(hand)
     if replace:
         hand = replace_hand(hand,replace,cards)
@@ -48,4 +47,3 @@ def replace_hand(hand,replace,cards):
     return hand
 
 
-player(shuffle_cards(create_cards()))

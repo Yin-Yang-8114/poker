@@ -7,7 +7,7 @@ def create_cards():
     cards = []
     for suit in ["H","S","D","C"]:
         for value in range(2, 15):
-            cards.append((suit, value))
+            cards.append((value,suit))
     return cards
 
 
