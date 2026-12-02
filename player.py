@@ -7,12 +7,12 @@ def player(cards):
     replace = validate_replace_hand(hand)
     if replace:
         hand = replace_hand(hand,replace,cards)
-        print_hand(hand)
-        print(hand)
+        print_hand("Player",hand)
     else:
         print("No cards to replace ")
-        print_hand(hand)
-    print(win_check(hand))
+        print_hand("Player final",hand)
+    have = win_check(hand)
+    return have,hand
  
 
 
@@ -20,7 +20,7 @@ def player(cards):
 
 
 def validate_replace_hand(hand):
-    print_hand(hand)
+    print_hand("Player",hand)
     while True:
         user_choice = input("Replace up to 3 cards (Enter to keep all) ").strip().split()
         if user_choice:
@@ -47,3 +47,4 @@ def replace_hand(hand,replace,cards):
     return hand
 
 
+# print(player(shuffle_cards(create_cards())))

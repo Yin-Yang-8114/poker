@@ -6,17 +6,13 @@ from player import replace_hand
 def computer(cards):
     again =["Full House","Quartet"]
     hand = deel_card(cards,5)
-    print_hand(hand)
-    print(hand)
     have = win_check(hand)
-    print(have)
     hand=replace_func(hand,have,cards)
     if have not in again:
         hand=replace_func(hand,have,cards)
         have = win_check(hand)
-        print(hand)
-        print(have)
-    return hand,have
+    print_hand("Computer",hand)
+    return have,hand
 
 
 
@@ -48,10 +44,8 @@ def replace_func(hand,have,cards):
             return hand
         else:
             hand=sorted(hand)
-            print(hand)
             hand = replace_hand(hand,[3,4,5],cards)
-            print(hand)
             return hand
 
 
-computer(shuffle_cards(create_cards()))
+# print(computer(shuffle_cards(create_cards())))

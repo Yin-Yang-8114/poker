@@ -1,8 +1,6 @@
 
 from cards import create_cards,shuffle_cards,deel_card
 
-card = shuffle_cards(create_cards())
-# hand=[("H","2"),("S","8"),("H","2"),("H","8"),("H","2")]
 
 
 def split_hand(hand):
@@ -25,7 +23,7 @@ def win_check(hand):
     if rank:
         return rank
     else:
-        return highest_card(values)
+        return None
 
 
 
@@ -42,7 +40,6 @@ def frequency_check(values):
             found[i]=1
         else:
             found[i]+=1
-    print(found)
     return found
 
 

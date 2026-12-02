@@ -27,19 +27,50 @@
 #     elif 2 in found.values():
 #         return "pair"
 
-hand=[("H","1"),("S","2"),("H","4"),("H","4"),("H","2")]
+# hand=[("H","1"),("S","2"),("H","4"),("H","4"),("H","2")]
 
 
 
-def check_index_to_replace(hand):
-    replace = []
-    values= [i[1] for i in hand]
-    for index,num in enumerate(values):
-        if values.count(num)==1:
-            replace.append(index)
-    return replace
+# def check_index_to_replace(hand):
+#     replace = []
+#     values= [i[1] for i in hand]
+#     for index,num in enumerate(values):
+#         if values.count(num)==1:
+#             replace.append(index)
+#     return replace
 
-print(check_index_to_replace(hand))
+# print(check_index_to_replace(hand))
+# def add_to(i,x,y):
+#     if i%2==0:
+#         x+=1
+#         return x
+#     else:
+#         y+=1
+#         return y
 
+def xzx():
+    x = 0
+    y =0 
+    i=0
+    while i != 10 :
+        add_to(i,x,y)
+        i+=1
+    print(x)
+    print(y)
 
+xzx()
 # print(hiilw(liat1))
+
+
+a = [14,12,11,11,3]
+b = [14,12,10,11,4]
+
+print(a > b)
+print(a < b )
+
+
+
+
+score= [0,0]
+score[1]-=1
+print(score)
